@@ -1,10 +1,11 @@
-FROM python:3.14-slim-trixie
+FROM ubuntu:latest
 
 # Hindari prompt interaktif saat apt install
 ENV DEBIAN_FRONTEND=noninteractive
 
 # Install dependencies sistem via apt
 RUN apt-get update && apt-get install -y \
+    python3-pip \
     git \
     p7zip-full \
     python3-wxgtk4.0 \

@@ -23,6 +23,6 @@ RUN apt-get update && apt-get install -y \
     libsdl2-dev \
     && rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir WoeUSB-ng
+RUN pip install --no-cache-dir --break-system-packages WoeUSB-ng
 
 CMD ["/bin/bash"]

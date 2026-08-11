@@ -12,7 +12,7 @@ docker pull arfshl/woeusb-ng
 - Run woeusb-ng GUI
 
 ````bash
-docker run -it --rm --privileged \
+xhost +local:docker && docker run -it --rm --privileged \
 -e DISPLAY=$DISPLAY \
 -v /tmp/.X11-unix:/tmp/.X11-unix \
 -v /dev:/dev \

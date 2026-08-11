@@ -3,6 +3,9 @@ name: Build
 on:
   push:
     branches: [ main ]
+    paths: 
+      - 'Dockerfile'
+      - '.github/workflows/build.yml'
   workflow_dispatch:
 
 permissions:

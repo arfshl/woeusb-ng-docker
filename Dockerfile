@@ -1,9 +1,7 @@
 FROM ubuntu:latest
 
-# Hindari prompt interaktif saat apt install
 ENV DEBIAN_FRONTEND=noninteractive
 
-# Install dependencies sistem via apt
 RUN apt-get update && apt-get install -y \
     python3-pip \
     git \
@@ -21,8 +19,9 @@ RUN apt-get update && apt-get install -y \
     libjpeg-dev \
     libtiff-dev \
     libsdl2-dev \
+    udev \
     && rm -rf /var/lib/apt/lists/*
 
-RUN pip install --no-cache-dir --break-system-packages WoeUSB-ng
+RUN pip install --no-cache-dir --break-system-packages woeusb-ng
 
 CMD ["/bin/bash"]
